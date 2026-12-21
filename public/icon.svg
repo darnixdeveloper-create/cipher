@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="cipher-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B101E" />
+      <stop offset="100%" stop-color="#131B33" />
+    </linearGradient>
+    <linearGradient id="cipher-accent" x1="112" y1="108" x2="404" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="55%" stop-color="#C026D3" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#cipher-bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="104" stroke="url(#cipher-accent)" stroke-opacity="0.28" stroke-width="6" />
+  <path
+    d="M256 108C174.262 108 108 171.682 108 250.236C108 286.625 122.248 319.832 145.676 345.037L131.6 398.5C130.12 404.12 135.42 409.16 140.96 407.4L198.2 389.2C216.292 394.826 235.758 397.872 256 397.872C337.738 397.872 404 334.19 404 255.636C404 177.082 337.738 108 256 108Z"
+    fill="url(#cipher-accent)"
+  />
+  <path
+    d="M256 176C222.863 176 196 202.863 196 236V250H184C175.163 250 168 257.163 168 266V312C168 320.837 175.163 328 184 328H328C336.837 328 344 320.837 344 312V266C344 257.163 336.837 250 328 250H316V236C316 202.863 289.137 176 256 176ZM220 236C220 216.118 236.118 200 256 200C275.882 200 292 216.118 292 236V250H220V236Z"
+    fill="#070B14"
+  />
+  <circle cx="256" cy="289" r="14" fill="#F8FAFC" />
+</svg>

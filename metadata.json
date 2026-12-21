@@ -1,0 +1,6 @@
+{
+  "name": "Cipher",
+  "description": "Private 1-to-1 messaging with auto-assigned DRX handles, realtime presence, and strict row-level security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
